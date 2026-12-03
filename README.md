@@ -351,6 +351,38 @@ My goal is to develop useful AI-powered software, integrate existing application
 
 <sub>Project: AI Notes · Platform: Anna AI OS · Developer: Oleh Datsyk</sub>
 
+
+---
+
+<div align="center">
+
+# 📊 GitHub Statistics
+
+<p>
+  <img
+    src="./profile/stats.svg"
+    alt="Oleh Datsyk GitHub Statistics"
+    width="100%"
+  />
+</p>
+
+<p>
+  <img
+    src="./profile/languages.svg"
+    alt="Oleh Datsyk Programming Languages"
+    width="80%"
+  />
+</p>
+
+<p>
+  <i>Automatically generated and updated using GitHub Actions.</i>
+</p>
+
+</div>
+
+---
+
+
 ## 💖 Sponsors
 
 I build open-source AI tools in Python, such as agents, MCP servers and RAG apps, and share them here. If my work is useful to you, you can support its development through GitHub Sponsors. Sponsorship helps pay for AI API usage, hosting for live demos, and time spent on tests, docs and fixes.
