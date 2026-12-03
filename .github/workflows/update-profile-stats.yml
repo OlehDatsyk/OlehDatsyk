@@ -3,10 +3,7 @@ name: Update GitHub Profile Statistics
 
 on:
   schedule:
-    # Automatically update every day at 03:00 UTC
     - cron: "0 3 * * *"
-
-  # Allow manual updates
   workflow_dispatch:
 
 permissions:
@@ -14,43 +11,34 @@ permissions:
 
 jobs:
   update:
-    name: Generate Profile Statistics
+    name: Generate Terminal Statistics
     runs-on: ubuntu-latest
 
     steps:
-      # Download your profile repository
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # Generate GitHub activity statistics
-      - name: Generate GitHub Stats
-        uses: h1s97x/gh-readme-card@main
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          card: user
-          params: >-
-            username=${{ github.repository_owner }}&show_icons=true&theme=dark&include_all_commits=true&number_format=long&show=reviews
-          path: profile/stats.svg
+          python-version: "3.12"
 
-      # Generate programming language statistics
-      - name: Generate Language Statistics
-        uses: h1s97x/gh-readme-card@main
-        with:
-          card: langs
-          params: >-
-            username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=dark
-          path: profile/languages.svg
+      - name: Generate GitHub Statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate_stats.py
 
-      # Save generated SVG files to GitHub
       - name: Commit updated statistics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add profile/*.svg
+          git add profile/terminal-stats.svg
 
           if git diff --staged --quiet; then
             echo "Statistics are already up to date."
           else
-            git commit -m "Update GitHub profile statistics"
+            git commit -m "Update GitHub terminal statistics"
             git push
           fi
