@@ -277,6 +277,80 @@ This is an independently developed software product, built with a focus on real-
  
 **Status:** Actively developed and improved.
 
+## 📝 AI Notes — AI-Powered Note Taking & Organisation
+
+<div align="center">
+
+  <a href="https://github.com/OlehDatsyk/ai-notes-app">
+    <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/>
+  </a>
+  <a href="https://anna.partners/developers/overview/welcome">
+    <img src="https://img.shields.io/badge/Platform-Anna%20AI%20OS-CB7048?style=for-the-badge&logoColor=white" alt="Anna AI OS"/>
+  </a>
+  <img src="https://img.shields.io/badge/Project-AI%20Integration-blue?style=for-the-badge" alt="AI Integration"/>
+
+</div>
+
+**AI Notes** is an independently developed AI-powered note-taking and knowledge organisation application designed to help users manage their notes, process written information and improve productivity through artificial intelligence.
+
+The project has been adapted for integration with **Anna AI OS**, allowing the application to become part of an external AI application ecosystem while retaining its existing backend, database and AI model-calling architecture.
+
+### ✨ Key Features
+
+- **AI-Powered Summarisation** — Transform selected notes into clear and concise summaries.
+- **Intelligent Organisation** — Generate AI-powered suggestions to improve note organisation.
+- **Smart Note Processing** — Select existing notes and send their content for AI analysis.
+- **AI-Generated Results** — Receive meaningful results based on the selected content.
+- **User-Controlled Saving** — Review AI-generated suggestions and confirm changes before saving.
+- **Note Management** — Work with existing notes through the application's interface.
+- **AI-Assisted Productivity** — Use artificial intelligence to make information easier to understand and organise.
+
+### 🤖 Anna AI OS Integration
+
+A major development milestone was adapting AI Notes for the **Anna AI OS Founding Builder Program**.
+
+The integration focuses on bringing the existing application into the Anna ecosystem without unnecessarily rewriting its original architecture.
+
+Key development areas include:
+
+- Anna App entry point and application integration.
+- Anna Developer Console configuration.
+- AI-powered note processing workflows.
+- External API integration through Anna's application environment.
+- Reusing existing backend and AI model-calling logic.
+- Application runtime and version configuration.
+- Integration testing and submission preparation.
+- Preparing the application for Anna App Store review.
+
+### 🛠️ Technical Highlights
+
+- Independent software development.
+- Full-stack application architecture.
+- AI API integration and LLM-powered workflows.
+- Backend and database integration.
+- External AI platform integration.
+- Application configuration and version management.
+- AI-assisted development using Claude Code.
+- Git and GitHub version control.
+- Testing, debugging and technical documentation.
+
+### 🌱 Development Goals
+
+The project represents my continued exploration of practical AI applications and emerging AI ecosystems.
+
+My goal is to develop useful AI-powered software, integrate existing applications with new platforms and gain experience building products that can reach real users.
+
+### 🔗 Project Links
+
+- 💻 **GitHub Repository:** [AI Notes](https://github.com/OlehDatsyk/ai-notes-app)
+- 🤖 **Anna AI OS Developer Hub:** [Developer Documentation](https://anna.partners/developers/overview/welcome)
+- 🌐 **My Portfolio:** [Remixfox](https://remixfox.co.uk)
+- 👨‍💻 **GitHub Profile:** [OlehDatsyk](https://github.com/OlehDatsyk)
+
+**Project Status:** Anna AI OS integration and initial development completed. Further testing, platform review and publication are the next milestones.
+
+<sub>Project: AI Notes · Platform: Anna AI OS · Developer: Oleh Datsyk</sub>
+
 ## 💖 Sponsors
 
 I build open-source AI tools in Python, such as agents, MCP servers and RAG apps, and share them here. If my work is useful to you, you can support its development through GitHub Sponsors. Sponsorship helps pay for AI API usage, hosting for live demos, and time spent on tests, docs and fixes.
