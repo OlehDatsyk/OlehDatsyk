@@ -277,7 +277,7 @@ This is an independently developed software product, built with a focus on real-
  
 **Status:** Actively developed and improved.
 
-## 📝 AI Notes — AI-Powered Note Taking & Organisation
+## 📝 AI Notes - AI-Powered Note Taking & Organisation
 
 <div align="center">
 
@@ -297,13 +297,13 @@ The project has been adapted for integration with **Anna AI OS**, allowing the a
 
 ### ✨ Key Features
 
-- **AI-Powered Summarisation** — Transform selected notes into clear and concise summaries.
-- **Intelligent Organisation** — Generate AI-powered suggestions to improve note organisation.
-- **Smart Note Processing** — Select existing notes and send their content for AI analysis.
-- **AI-Generated Results** — Receive meaningful results based on the selected content.
-- **User-Controlled Saving** — Review AI-generated suggestions and confirm changes before saving.
-- **Note Management** — Work with existing notes through the application's interface.
-- **AI-Assisted Productivity** — Use artificial intelligence to make information easier to understand and organise.
+- **AI-Powered Summarisation** - Transform selected notes into clear and concise summaries.
+- **Intelligent Organisation** - Generate AI-powered suggestions to improve note organisation.
+- **Smart Note Processing** - Select existing notes and send their content for AI analysis.
+- **AI-Generated Results** - Receive meaningful results based on the selected content.
+- **User-Controlled Saving** - Review AI-generated suggestions and confirm changes before saving.
+- **Note Management** - Work with existing notes through the application's interface.
+- **AI-Assisted Productivity** - Use artificial intelligence to make information easier to understand and organise.
 
 ### 🤖 Anna AI OS Integration
 
