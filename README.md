@@ -356,31 +356,30 @@ My goal is to develop useful AI-powered software, integrate existing application
 
 <div align="center">
 
-# 📊 GitHub Statistics
+
+---
+
+<div align="center">
+
+## 📊 GitHub Statistics
+
+<img
+  src="./profile/terminal-stats.svg"
+  alt="Oleh Datsyk GitHub Terminal Statistics"
+  width="100%"
+/>
 
 <p>
-  <img
-    src="./profile/stats.svg"
-    alt="Oleh Datsyk GitHub Statistics"
-    width="100%"
-  />
-</p>
-
-<p>
-  <img
-    src="./profile/languages.svg"
-    alt="Oleh Datsyk Programming Languages"
-    width="80%"
-  />
-</p>
-
-<p>
-  <i>Automatically generated and updated using GitHub Actions.</i>
+  <sub>
+    Automatically generated using Python,
+    GitHub GraphQL API and GitHub Actions.
+  </sub>
 </p>
 
 </div>
 
 ---
+
 
 
 ## 💖 Sponsors
