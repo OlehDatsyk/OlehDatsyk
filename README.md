@@ -134,6 +134,35 @@
 
 ###
 
+<hr>
+
+<h2 align="center">🌐 AI Community & Networking</h2>
+
+<p align="center">
+  <a href="https://ai.lounge.ai/@olehdatsyk">
+    <img src="https://img.shields.io/badge/AI%20Lounge-Community%20Member-FF7959?style=for-the-badge&logo=artificialintelligence&logoColor=white" alt="AI Lounge Member">
+  </a>
+</p>
+
+<p align="center">
+  Proud member of <a href="https://ai.lounge.ai/"><strong>AI Lounge</strong></a>,
+  an invite-only community connecting AI developers, founders, entrepreneurs and investors.
+</p>
+
+<p align="center">
+  Connecting with AI builders, exploring new technologies,
+  sharing projects and discovering opportunities for collaboration
+  across the AI ecosystem.
+</p>
+
+<p align="center">
+  <a href="https://ai.lounge.ai/@olehdatsyk">
+    <img src="https://img.shields.io/badge/View%20My%20AI%20Lounge%20Profile-FF7959?style=flat-square" alt="View AI Lounge Profile">
+  </a>
+</p>
+
+<hr>
+
 <!-- XERJ Corpus Hub Recognition -->
 ## 🏆 Recognition & Open-Source Contributions
 
