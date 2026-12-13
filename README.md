@@ -254,13 +254,30 @@ It also reflects the direction I'm developing towards: building practical AI-pow
 
   <!-- PostgreSQL -->
   <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgresql logo" />
+  <img width="12" />
+
+  <!-- Back end, front end and delivery -->
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,ts,nextjs,docker,git,githubactions" height="40" alt="FastAPI, Flask, TypeScript, Next.js, Docker, Git and GitHub Actions logos" />
 </div>
 
+<p align="left">
+  <b>AI development:</b>
+  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Anthropic%20Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/RAG%20%C2%B7%20pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="RAG with pgvector" />
+  <img src="https://img.shields.io/badge/MCP%20servers-000000?style=flat-square&logo=anthropic&logoColor=white" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
+</p>
 
-<!-- Snake Animation -->
+
+<!-- Snake Animation: my own contribution graph, redrawn daily by .github/workflows/snake.yml -->
 <div align="center">
-    
-  ![snake gif](https://github.com/TechnologyHell/TechnologyHell/blob/output/github-snake-dark.svg)
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OlehDatsyk/OlehDatsyk/output/github-snake-dark.svg" />
+    <img alt="My GitHub contribution graph, eaten by a snake" src="https://raw.githubusercontent.com/OlehDatsyk/OlehDatsyk/output/github-snake.svg" />
+  </picture>
 </div>
 
 ## 🚀 Featured Projects
@@ -372,6 +389,7 @@ My goal is to develop useful AI-powered software, integrate existing application
 ### 🔗 Project Links
 
 - 💻 **GitHub Repository:** [AI Notes](https://github.com/OlehDatsyk/ai-notes-app)
+- 🌐 **Live Demo:** [ai-notes-app-ror5.onrender.com](https://ai-notes-app-ror5.onrender.com) (the notes features; the AI assistant is switched off on the demo)
 - 🤖 **Anna AI OS Developer Hub:** [Developer Documentation](https://anna.partners/developers/overview/welcome)
 - 🌐 **My Portfolio:** [Remixfox](https://remixfox.co.uk)
 - 👨‍💻 **GitHub Profile:** [OlehDatsyk](https://github.com/OlehDatsyk)
@@ -380,11 +398,26 @@ My goal is to develop useful AI-powered software, integrate existing application
 
 <sub>Project: AI Notes · Platform: Anna AI OS · Developer: Oleh Datsyk</sub>
 
+## 🧰 More Projects
 
----
+Full-stack AI applications I designed, built and deployed. Every live demo below was checked on 13 December 2026; they run on Render's free plan, so the first visit after a quiet spell can take up to a minute.
 
-<div align="center">
+| Project | What it does | Code | Live Demo |
+|---|---|---|---|
+| 🛡️ **CodeSentinel AI** | AI-assisted code review and security analysis for GitHub repositories: real static-analysis scanners, labelled AI review, findings triage and approval-gated PR comments. FastAPI, React, PostgreSQL. | [GitHub](https://github.com/OlehDatsyk/codesentinel-ai) | Not deployed yet: runs locally with Docker; a Render Blueprint is included |
+| 📑 **ContractLens AI** | Contract intelligence: extracts key terms, flags risky clauses with verified evidence, tracks obligations and compares contracts. FastAPI, React. | [GitHub](https://github.com/OlehDatsyk/contractlens-ai) | [Open](https://contractlens-ai-8ji9.onrender.com) |
+| 🔎 **ResearchPilot AI** | Searches the web, compares sources and writes structured reports with validated citations. FastAPI, React. | [GitHub](https://github.com/OlehDatsyk/researchpilot-ai) | [Open](https://researchpilot-ai-hhbe.onrender.com) |
+| 📈 **ModelOps AI** | Monitoring, observability and cost intelligence for OpenAI, Claude and Gemini API usage. FastAPI, React, PostgreSQL. | [GitHub](https://github.com/OlehDatsyk/modelops-ai) | [Open](https://modelops-ai.onrender.com) |
+| ♿ **AccessiScan AI** | Web accessibility audits with real-browser axe-core scans, WCAG 2.2 mapping and transparent scoring. | [GitHub](https://github.com/OlehDatsyk/accessiscan-ai) | [Open](https://accessiscan-ai-frontend.onrender.com) |
+| 📋 **TenderPilot AI** | Tender and proposal management: requirement extraction with source verification, compliance matrix and bid/no-bid. | [GitHub](https://github.com/OlehDatsyk/tenderpilot-ai) | [Open](https://tenderpilot-ai-frontend.onrender.com) |
+| 💬 **FeedbackMind AI** | Customer feedback intelligence: sentiment and topic analysis, trends, alerts and reports. | [GitHub](https://github.com/OlehDatsyk/feedbackmind-ai) | [Open](https://feedbackmind-ai-frontend.onrender.com) |
+| 🏭 **WareTrack 3D** | Interactive 3D warehouse management and logistics simulation. Next.js, React Three Fiber, Prisma, PostgreSQL. | [GitHub](https://github.com/OlehDatsyk/WareTrack-3D) | [Open](https://waretrack-3d.onrender.com) |
+| 🎙️ **MeetPilot AI** | Meeting intelligence: transcription, summaries, decisions and action items. | [GitHub](https://github.com/OlehDatsyk/meetpilot-ai-meeting-intelligence) | [Open](https://meetpilot-frontend.onrender.com) |
+| 🌦️ **Weather MCP Server** | Model Context Protocol server with five weather tools for AI assistants. | [GitHub](https://github.com/OlehDatsyk/weather-mcp-server) | MCP endpoint for MCP clients: `https://weather-mcp-server-dnbc.onrender.com/mcp` |
 
+**Recently built, ready to deploy** (Docker and a Render Blueprint in each repository): [KnowledgeFlow AI](https://github.com/OlehDatsyk/knowledgeflow-ai) · [AgentForge AI](https://github.com/OlehDatsyk/agentforge-ai) · [InvoicePilot AI](https://github.com/OlehDatsyk/invoicepilot-ai) · [DataPilot AI](https://github.com/OlehDatsyk/datapilot-ai) · [TestPilot AI](https://github.com/OlehDatsyk/testpilot-ai)
+
+➡️ [All my repositories](https://github.com/OlehDatsyk?tab=repositories)
 
 ---
 
